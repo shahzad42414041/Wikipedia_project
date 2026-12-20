@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manage articles – WikiClone</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body data-tab="Special page">
+<main id="wk-content">
+
+<h1>Manage articles</h1>
+<div class="sub">Saved changes appear on the site immediately.</div>
+<div id="msg" class="notice" hidden></div>
+<p><a href="#" id="newBtn">Create new article</a></p>
+<section id="editor" hidden>
+<h2 id="ftitle"></h2>
+<form id="aform" class="wk-form wide">
+  <label>Title *<input name="title" required></label>
+  <label>Categories (comma separated)<input name="categories" placeholder="Astronomy, Planets"></label>
+  <label>Image URL<input name="image" type="url"></label>
+  <label>Image caption<input name="caption"></label>
+  <label>Lead section (the opening paragraph)<textarea name="summary" rows="4"></textarea></label>
+  <label>Infobox (one row per line, as “Name: Value”)<textarea name="infobox" rows="4"></textarea></label>
+  <label>Article text<textarea name="body" rows="14"></textarea></label>
+  <p class="help">== Heading ==, === Subheading ===, * bullet, # numbered, '''bold''', ''italic'', [[Article title]], [[Article title|shown text]], [https://example.com label]. Leave a blank line between paragraphs.</p>
+  <label>References (one per line)<textarea name="references" rows="3"></textarea></label>
+  <label class="chk"><input type="checkbox" name="featured"> Show on the main page as a featured article</label>
+  <button class="btn btn-primary">Save page</button> <button type="button" class="btn" id="cancel">Cancel</button>
+</form>
+</section>
+<table class="wikitable" style="width:100%">
+<thead><tr><th>Title</th><th>Categories</th><th>Last edited</th><th>Views</th><th>Actions</th></tr></thead>
+<tbody id="rows"><tr><td colspan="5">Loading…</td></tr></tbody></table>
+
+</main>
+<script src="../Js/main.js"></script><script src="../Js/Wikitext.js"></script><script src="../Js/Auth.js"></script><script src="../Js/SiteShell.js"></script><script src="../Js/HeaderAuth.js"></script><script src="../Js/search.js"></script><script src="admin.js"></script><script src="articles.js"></script>
+</body>
+</html>

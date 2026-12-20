@@ -1,5 +1,5 @@
 const SITE_NAME = 'WikiClone';
-const PROD_API = 'https://zany-goggles-gxqwxrrr76jqcpwvq-5000.app.github.dev/api';
+const PROD_API = 'https://super-duper-space-potato-qvggqxq6w453475g-5000.app.github.dev/api';
 
 const API = ['localhost', '127.0.0.1', ''].includes(location.hostname) ? 'http://localhost:5000/api' : PROD_API;
 const ROOT = location.pathname.includes('/Admin/') ? '../' : '';

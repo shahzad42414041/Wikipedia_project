@@ -4,5 +4,5 @@ const connectDB = require('./src/config/db');
 
 const PORT = process.env.PORT || 5000;
 connectDB()
-  .then(() => app.listen(PORT, () => console.log(`Flower Bouquet API running on port ${PORT}`)))
+  .then(() => app.listen(PORT, () => console.log(`wikipedia API running on port ${PORT}`)))
   .catch((e) => { console.error('MongoDB connection failed:', e.message); process.exit(1); });
